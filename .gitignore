@@ -1,0 +1,12 @@
+# Virtual environment
+.venv/
+
+# Cache Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Data rahasia
+.env
+.env.*
+!.env.example

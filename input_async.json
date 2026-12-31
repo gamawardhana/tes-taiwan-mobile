@@ -1,0 +1,12 @@
+{
+  "users": [
+    {"id": "budi", "max_active_tasks": 3},
+    {"id": "ani", "max_active_tasks": 1}
+  ],
+  "tasks": [
+    {"user_id": "budi", "action": "wait", "params": {"seconds": 2}},
+    {"user_id": "budi", "action": "wait", "params": {"seconds": 2}},
+    {"user_id": "budi", "action": "print", "params": {"message": "Tidak ikut menunggu"}},
+    {"user_id": "ani", "action": "wait", "params": {"seconds": 2}}
+  ]
+}
